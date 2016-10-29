@@ -19,17 +19,17 @@
 
  #Lab Task/Projects
  
-  * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
+* [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
 
-  * [Task 2 (02-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJS0FHNzVmZF9ZQUk)
+* [Task 2 (02-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJS0FHNzVmZF9ZQUk)
 
-  * [Task 3 (09-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJVjNZQ1lyWk5va3M)
+* [Task 3 (09-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJVjNZQ1lyWk5va3M)
 
-  * [Task 4 (16-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJZ0ZNMzN4bXNoQkE)
+* [Task 4 (16-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJZ0ZNMzN4bXNoQkE)
 
-  * [Project 1 (23-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJSW9kU0R4cTRpeG8)
+* [Project 1 (23-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJSW9kU0R4cTRpeG8)
 
-  * [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJaXZyVGdpV2ItUFU)
+* [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJaXZyVGdpV2ItUFU)
 
 
 #VM/Hackintosh 
