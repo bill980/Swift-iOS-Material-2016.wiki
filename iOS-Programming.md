@@ -17,7 +17,7 @@
 * [Lesson 4](https://drive.google.com/open?id=0B6h-QhE0KMzJRExBY2dvUVRhZnc)
 
 
-#CSS3 Assignments 
+ #Lab Task/Projects
 
 * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
 
