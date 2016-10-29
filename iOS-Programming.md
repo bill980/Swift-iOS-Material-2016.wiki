@@ -19,7 +19,7 @@
 
 #CSS3 Assignments 
 
- * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
+* [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
 
 * [Chapter 11 Color](https://www.dropbox.com/s/36odhdz88gnonjz/Css_Chapter11_color_Assignment.rar?dl=0)
 
