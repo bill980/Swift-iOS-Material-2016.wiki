@@ -23,7 +23,7 @@
 
   * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
 
-  * [Chapter 11 Color](https://www.dropbox.com/s/36odhdz88gnonjz/Css_Chapter11_color_Assignment.rar?dl=0)
+  * [Task 2 (2-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJS0FHNzVmZF9ZQUk)
 
   * [Chapter 12 Text](https://www.dropbox.com/s/656xxdcwldssmjz/Chapter%2012%20%28Text%29Assignment.rar?dl=0)
 
