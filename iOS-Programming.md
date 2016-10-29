@@ -20,6 +20,7 @@
 
 * [Class 1 (28-Aug-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJOUVTZmhqMThFcG8)
 
+* [Class 2 (05-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZDZZUHdfSHNfNWc)
 
 #Lab Task/Projects
  
