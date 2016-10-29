@@ -1,1 +1,56 @@
-Welcome to the iOS-Assigments wiki!
+#Books
+
+
+* [Swift Programming - Matthew Mathias]( https://drive.google.com/open?id=0B6h-QhE0KMzJcm5GX1dYWldjTm8)
+
+* [Swift Programming Guide - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
+
+
+#Project Lessons Material
+
+* [Playground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M) 
+
+* [Lesson 1](https://drive.google.com/open?id=0B6h-QhE0KMzJTE9GSjRVbWducVE)
+
+* [Lesson 2](https://drive.google.com/open?id=0B6h-QhE0KMzJbG1DdkNZQ1lwZFk)
+
+* [Lesson 3](https://drive.google.com/open?id=0B6h-QhE0KMzJRHRSNXJKclNMa0k)
+
+* [Lesson 4](https://drive.google.com/open?id=0B6h-QhE0KMzJRExBY2dvUVRhZnc)
+
+#Class Code
+
+* [Class 1 (28-Aug-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJOUVTZmhqMThFcG8)
+
+* [Class 2 (05-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZDZZUHdfSHNfNWc)
+
+* [Class 3 (18-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJdl9sY21aTE1CZEU)
+
+* [Class 4 (25-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZUtVVmhOQ1R6MUE)
+
+* [Class 5 (02-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZ3ctSjVWUWNhRFE)
+
+* [Class 6 (09-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZDEzQmpTejVHVWc)
+
+* [Class 7 (16-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJODhQdHVDaGlyZkk)
+
+* [Class 8 (23-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJNjVCMTBhRUN1ejA)
+
+
+#Lab Task/Projects
+ 
+* [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
+
+* [Task 2 (02-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJS0FHNzVmZF9ZQUk)
+
+* [Task 3 (09-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJVjNZQ1lyWk5va3M)
+
+* [Task 4 (16-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJZ0ZNMzN4bXNoQkE)
+
+* [Project 1 (23-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJSW9kU0R4cTRpeG8)
+
+* [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJaXZyVGdpV2ItUFU)
+
+#VM/Hackintosh 
+
+ * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
