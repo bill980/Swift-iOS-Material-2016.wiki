@@ -4,7 +4,7 @@
 * [Swift Programming - Matthew Mathias]( https://drive.google.com/open?id=0B6h-QhE0KMzJcm5GX1dYWldjTm8)
 
 
- #Project Lessons Material
+#Project Lessons Material
 
 * [Playground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M) 
 
@@ -16,8 +16,7 @@
 
 * [Lesson 4](https://drive.google.com/open?id=0B6h-QhE0KMzJRExBY2dvUVRhZnc)
 
-
- #Lab Task/Projects
+#Lab Task/Projects
  
 * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
 
@@ -30,7 +29,6 @@
 * [Project 1 (23-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJSW9kU0R4cTRpeG8)
 
 * [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJaXZyVGdpV2ItUFU)
-
 
 #VM/Hackintosh 
 
