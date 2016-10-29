@@ -18,6 +18,8 @@
 
 #Class Code
 
+* [Class 1 (28-Aug-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJOUVTZmhqMThFcG8)
+
 
 #Lab Task/Projects
  
