@@ -6,7 +6,7 @@
 
  #Project Lessons Material
 
-* [Plyaground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M)
+* [Playground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M)
 
 * [Chapter 2](https://www.dropbox.com/s/4x4ps2dzfeu5jfn/Chapter%202.rar?dl=0)
 
