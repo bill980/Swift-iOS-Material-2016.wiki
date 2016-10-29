@@ -19,8 +19,6 @@
 
  #Lab Task/Projects
  
- ###Beginner
-
   * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
 
   * [Task 2 (02-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJS0FHNzVmZF9ZQUk)
