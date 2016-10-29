@@ -6,8 +6,8 @@
 
  #Project Lessons Material
 
-* [Chapter 1](https://www.dropbox.com/s/gwahy7k7ki9a62j/PageStructure.png?dl=0)
-x
+* [Plyaground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M)
+
 * [Chapter 2](https://www.dropbox.com/s/4x4ps2dzfeu5jfn/Chapter%202.rar?dl=0)
 
 * [Chapter 3](https://www.dropbox.com/s/ggbyn9o0duu8tv8/Chapter%203.rar?dl=0)
