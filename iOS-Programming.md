@@ -19,7 +19,7 @@
 
  #Lab Task/Projects
  
-   #Beginner
+   # Beginner
 
 * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
 
