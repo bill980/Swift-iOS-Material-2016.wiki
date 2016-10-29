@@ -31,3 +31,8 @@ x
 * [Chapter 11 Color](https://www.dropbox.com/s/36odhdz88gnonjz/Css_Chapter11_color_Assignment.rar?dl=0)
 
 * [Chapter 12 Text](https://www.dropbox.com/s/656xxdcwldssmjz/Chapter%2012%20%28Text%29Assignment.rar?dl=0)
+
+
+#VM/Hackintosh 
+
+ * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
