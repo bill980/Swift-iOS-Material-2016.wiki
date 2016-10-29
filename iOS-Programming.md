@@ -8,21 +8,14 @@
 
 * [Playground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M)
 
-* [Chapter 2](https://www.dropbox.com/s/4x4ps2dzfeu5jfn/Chapter%202.rar?dl=0)
+* [Lesson 1](https://drive.google.com/open?id=0B6h-QhE0KMzJTE9GSjRVbWducVE)
 
-* [Chapter 3](https://www.dropbox.com/s/ggbyn9o0duu8tv8/Chapter%203.rar?dl=0)
+* [Lesson 2](https://drive.google.com/open?id=0B6h-QhE0KMzJbG1DdkNZQ1lwZFk)
 
-* [Chapter 4](https://www.dropbox.com/s/mrc8vn9codvkce9/Chapter%204.rar?dl=0)
+* [Lesson 3](https://drive.google.com/open?id=0B6h-QhE0KMzJRHRSNXJKclNMa0k)
 
-* [Chapter 5](https://www.dropbox.com/s/l2cns8jpud6les4/Chapter%205.rar?dl=0)
+* [Lesson 4](https://drive.google.com/open?id=0B6h-QhE0KMzJRExBY2dvUVRhZnc)
 
-* [Chapter 6](https://www.dropbox.com/s/y43a2q5dwn0jm34/Chapter%206.rar?dl=0)
-
-* [Chapter 7](https://www.dropbox.com/s/crzwg6lkspaqwdt/Chapter%207.rar?dl=0)
-
-* [Chapter 8](https://www.dropbox.com/s/92100l15ppwgih9/Chapter%208.rar?dl=0)
-
-* [HTML Revision Assignments](https://www.dropbox.com/s/j9b0a3nyxc3fi90/HTML%20Revision_Assignment.rar?dl=0)
 
 #CSS3 Assignments 
 
