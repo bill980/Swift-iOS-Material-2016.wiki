@@ -1,13 +1,8 @@
 ##  Course Books
 
 
-* [HTML and CSS - Jon Duckett]( https://www.dropbox.com/s/bwnqmm4d0lhi2w2/Wiley.HTML.and.CSS.Oct.2011.pdf?dl=0)
+* [Swift Programming - Matthew Mathias]( https://drive.google.com/open?id=0B6h-QhE0KMzJcm5GX1dYWldjTm8)
 
-* [A Smarter Way to Learn JavaScript - Mark Myers](https://www.dropbox.com/s/piq2piqrwbo80y0/Smarter%20way%20to%20learn%20Javascript.pdf?dl=0)
-
-* [Git Essentials] (https://www.dropbox.com/s/j5p79h9s2w2t7vw/Git%20Essentials.pdf?dl=0)
-
-* [Joy of Bootstrap] (https://www.dropbox.com/s/i7ki23fibiilsua/Joy%20of%20Bootstrap.pdf?dl=0)
 
  #HTML5 Assignments 
 
