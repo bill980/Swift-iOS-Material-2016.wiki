@@ -22,6 +22,9 @@
 
 * [Class 2 (05-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZDZZUHdfSHNfNWc)
 
+* [Class 3 (18-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJdl9sY21aTE1CZEU)
+
+
 #Lab Task/Projects
  
 * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
