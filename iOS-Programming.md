@@ -24,6 +24,16 @@
 
 * [Class 3 (18-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJdl9sY21aTE1CZEU)
 
+* [Class 4 (25-Sep-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZUtVVmhOQ1R6MUE)
+
+* [Class 5 (02-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZ3ctSjVWUWNhRFE)
+
+* [Class 6 (09-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZDEzQmpTejVHVWc)
+
+* [Class 7 (16-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJODhQdHVDaGlyZkk)
+
+* [Class 8 (23-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJNjVCMTBhRUN1ejA)
+
 
 #Lab Task/Projects
  
