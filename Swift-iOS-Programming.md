@@ -49,7 +49,7 @@
 
 * [Project 1 (23-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJSW9kU0R4cTRpeG8)
 
-* [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJaXZyVGdpV2ItUFU)
+* [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJc0VUQXpyd0wyYW8)
 
 #VM/Hackintosh 
 
