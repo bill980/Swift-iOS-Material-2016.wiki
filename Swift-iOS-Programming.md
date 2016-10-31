@@ -36,6 +36,8 @@
 
 * [Class 8 (23-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJNjVCMTBhRUN1ejA)
 
+* [Class 9 (30-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJQ0FybW5zSmxjTms)
+
 
 #Lab Task/Projects
  
