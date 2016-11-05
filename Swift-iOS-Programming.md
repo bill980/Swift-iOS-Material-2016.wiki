@@ -18,6 +18,9 @@
 
 * [Lesson 4](https://drive.google.com/open?id=0B6h-QhE0KMzJRExBY2dvUVRhZnc)
 
+* [Lesson 5](https://drive.google.com/open?id=0B6h-QhE0KMzJaFFHVmdRZV9ySjA)
+
+
 #Class Code
 
 * [Class 1 (28-Aug-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJOUVTZmhqMThFcG8)
