@@ -41,6 +41,8 @@
 
 * [Class 9 (30-Oct-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJQ0FybW5zSmxjTms)
 
+* [Class 10 (6-Nov-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJaERkNHc1eWUtV1E)
+
 
 #Lab Task/Projects
  
