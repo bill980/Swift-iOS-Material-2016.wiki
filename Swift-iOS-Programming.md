@@ -63,3 +63,6 @@
 #VM/Hackintosh 
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
+
+ * [VM Video Guide](https://www.youtube.com/watch?v=TORyg0YUf8o&feature=youtu.be)
+
