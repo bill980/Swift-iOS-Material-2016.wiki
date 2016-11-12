@@ -20,6 +20,9 @@
 
 * [Lesson 5](https://drive.google.com/open?id=0B6h-QhE0KMzJaFFHVmdRZV9ySjA)
 
+* [Lesson 6](https://drive.google.com/open?id=0B6h-QhE0KMzJaWtRZklWcU1mRXc)
+
+
 
 #Class Code
 
