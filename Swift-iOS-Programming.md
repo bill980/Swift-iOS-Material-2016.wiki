@@ -8,7 +8,7 @@
 
 #Project Lessons Material
 
-* [Playground Collections](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M) 
+* [Playground Collections (Exercises)](https://drive.google.com/open?id=0B6h-QhE0KMzJaF9SYU5rbHpOQ2M) 
 
 * [Lesson 1](https://drive.google.com/open?id=0B6h-QhE0KMzJTE9GSjRVbWducVE)
 
