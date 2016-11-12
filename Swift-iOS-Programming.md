@@ -58,7 +58,7 @@
 
 * [Project 2 (30-Oct-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJc0VUQXpyd0wyYW8)
 
-* [Project 3 (13-Nove-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJWUx6cnBWVWx6c28)
+* [Project 3 (13-Nov-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJWUx6cnBWVWx6c28)
 
 #VM/Hackintosh 
 
