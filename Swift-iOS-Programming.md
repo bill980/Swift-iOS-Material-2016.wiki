@@ -48,6 +48,8 @@
 
 * [Class 11 (13-Nov-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZ1RmTkdpRGd4Rkk)
 
+* [Class 12 (20-Nov-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJQmZsOGZIWjE5b00)
+
 
 #Lab Task/Projects
  
