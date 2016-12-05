@@ -50,6 +50,8 @@
 
 * [Class 12 (20-Nov-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJQmZsOGZIWjE5b00)
 
+* [Class 13 (27-Nov-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJcXYtdnRCNWx5WTA)
+
 
 #Lab Task/Projects
  
