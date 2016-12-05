@@ -52,6 +52,7 @@
 
 * [Class 13 (27-Nov-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJcXYtdnRCNWx5WTA)
 
+* [Class 14 (4-Dec-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJQ0JPNEptanRqV0k)
 
 #Lab Task/Projects
  
