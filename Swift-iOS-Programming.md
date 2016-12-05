@@ -67,6 +67,8 @@
 
 * [Project 3 (13-Nov-2016) & (20-Nov-2016)](https://drive.google.com/file/d/0B6h-QhE0KMzJS19oUWEwa0JkWnc/view?usp=sharing)
 
+* [Project 4 (11-Dec-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJTkhjRl94NUFMMVk)
+
 #VM/Hackintosh 
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
