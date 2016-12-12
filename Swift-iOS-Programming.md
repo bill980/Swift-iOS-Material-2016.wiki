@@ -54,6 +54,9 @@
 
 * [Class 14 (04-Dec-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJQ0JPNEptanRqV0k)
 
+* [Class 15 (11-Dec-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJblNBa3Jrc1FuUnc)
+
+
 #Lab Task/Projects
  
 * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
