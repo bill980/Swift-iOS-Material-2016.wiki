@@ -56,6 +56,8 @@
 
 * [Class 15 (11-Dec-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJblNBa3Jrc1FuUnc)
 
+* [Class 16 (18-Dec-16)](https://drive.google.com/open?id=0B6h-QhE0KMzJZHVaV3hvSXZUMm8)
+
 
 #Lab Task/Projects
  
