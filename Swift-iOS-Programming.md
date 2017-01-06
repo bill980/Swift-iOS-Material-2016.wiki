@@ -79,6 +79,8 @@
 
 * [Project 4 (11-Dec-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJTkhjRl94NUFMMVk)
 
+* [Project 5 (8-Jan-2017)](https://drive.google.com/file/d/0B6h-QhE0KMzJYXVSNDVQSUxFbE0/view)
+
 #VM/Hackintosh 
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
