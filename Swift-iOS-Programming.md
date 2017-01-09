@@ -60,6 +60,7 @@
 
 * [Class 17 (01-Jan-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJMHJ2d2JhZTNKazg)
 
+* [Class 18 (08-Jan-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJS1p3V3ZXWGJpMkU)
 
 #Lab Task/Projects
  
