@@ -22,6 +22,8 @@
 
 * [Lesson 6](https://drive.google.com/open?id=0B6h-QhE0KMzJaWtRZklWcU1mRXc)
 
+* [Lesson 7](https://drive.google.com/open?id=0B6h-QhE0KMzJemxkNjJUdHVnYlU)
+
 
 
 #Class Code
