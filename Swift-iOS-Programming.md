@@ -84,7 +84,7 @@
 
 * [Project 5 (8-Jan-2017)](https://drive.google.com/file/d/0B6h-QhE0KMzJYXVSNDVQSUxFbE0/view)
 
-* [Project 6 (15-Jan-2017)](https://drive.google.com/open?id=0B6h-QhE0KMzJTkdsdTE1Mk4tMGc)
+* [Project 6 (22-Jan-2017)](https://drive.google.com/open?id=0B6h-QhE0KMzJbE4wMGd1eS02TGs)
 
 #VM/Hackintosh 
 
