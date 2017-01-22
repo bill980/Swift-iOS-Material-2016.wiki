@@ -64,6 +64,8 @@
 
 * [Class 18 (08-Jan-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJS1p3V3ZXWGJpMkU)
 
+* [Class 19 (22-Jan-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJZjJxMmFWLWY2WU0)
+
 #Lab Task/Projects
  
 * [Task 1 (26-Sep-2016)](https://drive.google.com/open?id=0B6h-QhE0KMzJYTVhcWk5TFhwc0E)
