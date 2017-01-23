@@ -88,6 +88,8 @@
 
 * [Project 6 (22-Jan-2017)](https://drive.google.com/open?id=0B6h-QhE0KMzJbE4wMGd1eS02TGs)
 
+* [Project 7 (29-Jan-2017)](https://drive.google.com/open?id=0B6h-QhE0KMzJZzlXNnpJdUV1Zlk)
+
 #VM/Hackintosh 
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
