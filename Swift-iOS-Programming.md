@@ -90,6 +90,8 @@
 
 * [Project 7 (29-Jan-2017)](https://drive.google.com/open?id=0B6h-QhE0KMzJZzlXNnpJdUV1Zlk)
 
+* [Project 8] (https://drive.google.com/open?id=0B6h-QhE0KMzJVGhtTmYwbUNtMEU)
+
 #VM/Hackintosh 
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
