@@ -68,6 +68,8 @@
 
 * [Class 20 (29-Jan-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJSnRKSDY5ZjhlRGc)
 
+* [Class 21 (12-Feb-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJUHVVaDZlekZpNDA)
+
 
 #Lab Task/Projects
  
