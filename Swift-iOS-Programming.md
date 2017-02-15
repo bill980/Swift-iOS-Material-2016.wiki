@@ -25,7 +25,7 @@
 * [Lesson 7](https://drive.google.com/open?id=0B6h-QhE0KMzJemxkNjJUdHVnYlU)
 
 #Lecture's Recording
- [Recordings](https://drive.google.com/open?id=0B6h-QhE0KMzJVW5aWXhnSjBnSVE)
+* [Recordings](https://drive.google.com/open?id=0B6h-QhE0KMzJVW5aWXhnSjBnSVE)
 
 
 
