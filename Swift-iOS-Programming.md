@@ -26,6 +26,7 @@
 
 * [Lesson 7](https://drive.google.com/open?id=0B6h-QhE0KMzJemxkNjJUdHVnYlU)
 
+**iOS Development Nano degree**
 
 
 #Lecture's Recording
