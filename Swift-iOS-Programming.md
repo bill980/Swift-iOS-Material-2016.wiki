@@ -8,6 +8,8 @@
 
 #Project Lessons Material
 
+**# Beginning iOS Development Nano degree**
+
 * [Playground Collections (Exercises)](https://drive.google.com/open?id=0B6h-QhE0KMzJQkdpeW85WW5KWWM) 
 
 * [Lesson 1](https://drive.google.com/open?id=0B6h-QhE0KMzJTE9GSjRVbWducVE)
@@ -24,10 +26,10 @@
 
 * [Lesson 7](https://drive.google.com/open?id=0B6h-QhE0KMzJemxkNjJUdHVnYlU)
 
+
+
 #Lecture's Recording
 * [Recordings](https://drive.google.com/open?id=0B6h-QhE0KMzJVW5aWXhnSjBnSVE)
-
-
 
 
 #Class Code
