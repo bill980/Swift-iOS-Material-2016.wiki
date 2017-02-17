@@ -8,7 +8,7 @@
 
 #Project Lessons Material
 
-**# Beginning iOS Development Nano degree**
+**Beginning iOS Development Nano degree**
 
 * [Playground Collections (Exercises)](https://drive.google.com/open?id=0B6h-QhE0KMzJQkdpeW85WW5KWWM) 
 
