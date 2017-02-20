@@ -79,6 +79,8 @@
 
 * [Class 21 (12-Feb-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJUHVVaDZlekZpNDA)
 
+* [Class 22 (19-Feb-17)](https://drive.google.com/open?id=0B6h-QhE0KMzJdk40dFpUczJUb2s)
+
 
 #Lab Task/Projects
  
