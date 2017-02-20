@@ -28,7 +28,7 @@
 
 **iOS Development Nano degree**
 
-* [Lesson 1](https://drive.google.com/open?id=0B6h-QhE0KMzJYmhMd0UtT0JDOTQ)
+* [Lesson 1](https://drive.google.com/open?id=0B6h-QhE0KMzJNE9EWmZOd09EWDg)
 
 
 #Lecture's Recording
